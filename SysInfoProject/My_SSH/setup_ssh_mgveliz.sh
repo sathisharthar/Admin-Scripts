@@ -8,7 +8,7 @@ SSH_DIR="$HOME_DIR/.ssh"
 AUTH_FILE="$SSH_DIR/authorized_keys"
 
 # The OpenSSH Public Key provided
-KEY_CONTENT="ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDLSV3CuCfX91OYNH+9+rzHrAiU/dr3qiHWHDqo9+ZebjJl0JoSVokzTWLZ3Loxkf2unnQTXW5+Pt4dnDoWe7zmrb5yWF1J/N0DLwCFfZFrz0jn7fLLZ+zd7ZoNA+/A+FsDpWR2Bvtf9lGKflQF2kyAJURZ/8gM3JYIiECcy02lwSdUtRXhvfyK56ac5yIhgxKVJsgF5BbFygf0r5L7Pn7W1OyUGaL9un1dONHC0++JKkHSCBBE3P+uQgUePPNtnkTtADyDIZeYCeBFRMSSta/qhp30/kIRoP5hkCwC8lFrauUEMLaLT9N0P7U4cc6qF/odkJecl9smiU9cyxwAPTpv mgveliz@oxya.com"
+KEY_CONTENT=""
 
 # 2. Check if the user exists
 if ! id "$TARGET_USER" &>/dev/null; then
